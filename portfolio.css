@@ -299,3 +299,4 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   .corner { position: relative; top: auto; right: auto; width: min(62%, 260px); margin: 2.5rem 0 0 auto; }
   .corner.c-tall { width: min(46%, 200px); }
 }
+.hero .big { font-size: 1.2em; }
